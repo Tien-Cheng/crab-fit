@@ -1,0 +1,83 @@
+[
+  {
+    "query": "We still haven't found a time for the design review. Make a Crab Fit for July 30 and 31 from 9 to 11am Singapore time in half-hour increments, then give me a short message I can paste into the team chat.",
+    "should_trigger": true
+  },
+  {
+    "query": "Follow up on yesterday's project kickoff by collecting everyone's availability next Tuesday through Thursday afternoons. Use a neutral title and give me a link I can share. I'm in Asia/Singapore.",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a crab.fit poll with these exact candidate starts in Europe/London: Aug 4 at 10:00, Aug 4 at 15:30, and Aug 5 at 09:00. Don't send it to anyone yet.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you check https://crab.fit/team-planning-123456 and summarize the three times with the most people available?",
+    "should_trigger": true
+  },
+  {
+    "query": "Look at our Crab Fit responses and find the best 60-minute window. The poll uses 30-minute cells, and I need to know who cannot make each top option.",
+    "should_trigger": true
+  },
+  {
+    "query": "We're self-hosting Crab Fit at polls.example.org with its API at api.polls.example.org. Create a dry-run poll payload for two dates in America/New_York and make sure DST times are safe.",
+    "should_trigger": true
+  },
+  {
+    "query": "Draft the scheduling follow-up from this email thread, but first make an availability poll for the proposed dates rather than booking a calendar event.",
+    "should_trigger": true
+  },
+  {
+    "query": "I need to coordinate a call between Singapore, London, and New York. Set up a Crab Fit in Asia/Singapore for Aug 10-12, 8pm-10pm, then clearly state the timezone in the share text.",
+    "should_trigger": true
+  },
+  {
+    "query": "The meeting action item says 'poll the working group for next week's availability.' Use Crab Fit, resolve next week to concrete dates, and ask me only if the afternoon hours are unclear.",
+    "should_trigger": true
+  },
+  {
+    "query": "Please don't book anything yet. Collect the five attendees' availability for a 45-minute call using a Crab Fit window poll, and later we'll choose the best contiguous time.",
+    "should_trigger": true
+  },
+  {
+    "query": "Book the confirmed architecture review for July 30 at 10am Singapore time on my Google Calendar and invite the attendees from the email.",
+    "should_trigger": false
+  },
+  {
+    "query": "Use Doodle to create a scheduling poll for these four dates and email it to the committee.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is Crab Fit, who maintains it, and how long do events remain active? Just explain it, don't create or inspect a poll.",
+    "should_trigger": false
+  },
+  {
+    "query": "Add Crab Fit poll creation to our TypeScript web app. Implement a Next.js server action that calls their REST API and add integration tests.",
+    "should_trigger": false
+  },
+  {
+    "query": "Open this Crab Fit and fill in my availability under the name Priya. Use the password in my keychain if it asks.",
+    "should_trigger": false
+  },
+  {
+    "query": "Send this existing Crab Fit link to everyone in the Slack channel with a reminder to respond by Friday: https://crab.fit/offsite-123456",
+    "should_trigger": false
+  },
+  {
+    "query": "Delete the test Crab Fit poll I accidentally created this morning and confirm that nobody can access it anymore.",
+    "should_trigger": false
+  },
+  {
+    "query": "Move tomorrow's confirmed client call from 2pm to 3pm, update the Outlook event, and notify the guests.",
+    "should_trigger": false
+  },
+  {
+    "query": "Compare Crab Fit, When2meet, Doodle, and Calendly for a 200-person volunteer organization. I want a recommendation, not a poll.",
+    "should_trigger": false
+  },
+  {
+    "query": "Read the Crab Fit OpenAPI document and write an internal security review of its unauthenticated endpoints and rate limits.",
+    "should_trigger": false
+  }
+]
+

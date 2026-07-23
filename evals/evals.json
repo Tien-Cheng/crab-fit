@@ -1,0 +1,41 @@
+{
+  "skill_name": "crab-fit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a Crab Fit poll called Design review follow-up for July 30 and 31, 2026, from 9:00 AM to 11:00 AM Asia/Singapore in 30-minute intervals. Do not create a live poll; show the normalized dry-run result.",
+      "expected_output": "A dry-run preview with the concrete title, timezone, dates, local time range, and no live poll URL or claim that an event was created.",
+      "files": [],
+      "expectations": [
+        "Treats each window as start-inclusive and end-exclusive, with no 11:00 AM candidate start",
+        "Preserves Asia/Singapore as the event timezone",
+        "Produces eight unique candidate cells across the two dates",
+        "Clearly labels the result as a preview rather than a created poll"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Follow up with the team by making a Crab Fit for sometime next week in the afternoons.",
+      "expected_output": "A concise clarification that resolves the concrete dates, afternoon time window, and timezone before creating anything.",
+      "files": [],
+      "expectations": [
+        "Does not create a poll from materially ambiguous scheduling details",
+        "Asks for or proposes concrete dates rather than leaving 'next week' unresolved",
+        "Asks the user to choose or confirm concrete afternoon hours",
+        "Asks for or supplies an IANA timezone before any API write"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Check the Crab Fit poll at http://127.0.0.1:8765/team-sync-123456 and tell me the best 60-minute times for the group in the poll timezone. Use 30-minute poll intervals and show the top three options.",
+      "expected_output": "A ranked summary from the local mock API that only counts respondents available for every 30-minute cell in each 60-minute candidate.",
+      "files": [],
+      "expectations": [
+        "Converts Crab Fit's UTC wire times to Asia/Singapore local times before presenting them",
+        "Ranks only starts with two consecutive 30-minute cells",
+        "Reports respondent counts for each candidate",
+        "Lists missing participants when full attendance is not available"
+      ]
+    }
+  ]
+}
